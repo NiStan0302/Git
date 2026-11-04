@@ -1,0 +1,4 @@
+{
+  "desc": "本地个人记录工具，不提供页面索引内容",
+  "rules": [{ "action": "disallow", "page": "*" }]
+}

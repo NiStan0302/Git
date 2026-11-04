@@ -1,3 +1,32 @@
-# Git
+# 到岗记
 
-This repository was initialized from the local `Git` folder.
+个人使用的 WFH、到岗和请假月历微信小程序试用版。所有记录只保存在当前微信本地环境。
+
+## 运行
+
+1. 安装微信开发者工具。
+2. 导入当前目录，AppID 使用测试号。
+3. 编译并打开 `pages/index/index`。
+4. 使用 2026 年月份的日期进行记录和核对。
+
+## 测试
+
+当前 Codex 环境可使用：
+
+```powershell
+& $env:CODEX_MCP_NODE_PATH --test tests/*.test.js
+```
+
+如果系统中已有 Node.js，也可以运行：
+
+```powershell
+node --test tests/*.test.js
+```
+
+## 计算口径
+
+目标天数 = `ceil((本月工作日 - 本月请假) × 到岗比例)`，结果最低为 0。周末永远不是工作日。普通法定节假日只休法定当天，春节使用 2026 年完整官方假期。
+
+## 数据说明
+
+卸载小程序、清理微信数据或更换设备后，本地记录无法恢复。本试用版不上传、不联网、不提供云备份。

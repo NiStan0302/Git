@@ -1,0 +1,13 @@
+.settings-page { min-height: 100vh; padding: 40rpx 32rpx 80rpx; box-sizing: border-box; }
+.section-card { margin-bottom: 24rpx; padding: 32rpx; border-radius: 28rpx; background: #fff; }
+.section-label { display: block; margin-bottom: 24rpx; color: #68768a; font-size: 24rpx; font-weight: 600; }
+.ratio-row { display: flex; align-items: center; }
+.ratio-input { width: 220rpx; font-size: 64rpx; font-weight: 700; }
+.ratio-unit { margin-left: 10rpx; font-size: 32rpx; }
+.help, .body-copy { display: block; margin-top: 14rpx; color: #718096; font-size: 24rpx; line-height: 1.7; }
+.error { display: block; margin-top: 16rpx; color: #b44d59; font-size: 24rpx; }
+.actions { display: flex; gap: 20rpx; margin-top: 28rpx; }
+.actions button { flex: 1; border-radius: 18rpx; font-size: 28rpx; }
+.secondary { background: #eef1f5; color: #526078; }
+.primary { background: #183b62; color: #fff; }
+.explanation { padding-bottom: 36rpx; }

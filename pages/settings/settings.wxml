@@ -1,0 +1,22 @@
+<view class="settings-page">
+  <view class="section-card">
+    <text class="section-label">到岗要求</text>
+    <view class="ratio-row">
+      <input class="ratio-input" type="digit" value="{{ratioText}}" bindinput="onRatioInput" />
+      <text class="ratio-unit">%</text>
+    </view>
+    <text class="help">默认 30%，支持 0–100，最多一位小数。</text>
+    <text wx:if="{{error}}" class="error">{{error}}</text>
+    <view class="actions">
+      <button class="secondary" bindtap="resetRatio">恢复默认</button>
+      <button class="primary" bindtap="saveRatio">保存</button>
+    </view>
+  </view>
+
+  <view class="section-card explanation">
+    <text class="section-label">数据范围</text>
+    <text class="body-copy">节假日数据覆盖 2026 年 1–12 月。</text>
+    <text class="body-copy">记录只保存在当前微信本地环境。清理微信数据、删除小程序或更换设备后无法恢复。</text>
+    <text wx:if="{{storageError}}" class="error">{{storageError}}</text>
+  </view>
+</view>

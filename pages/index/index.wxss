@@ -1,0 +1,52 @@
+.page { min-height: 100vh; padding: 0 32rpx 56rpx; box-sizing: border-box; }
+.app-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 26rpx; }
+.brand { display: flex; align-items: center; gap: 18rpx; font-size: 32rpx; font-weight: 700; }
+.brand-mark { display: grid; width: 62rpx; height: 62rpx; place-items: center; border-radius: 20rpx; background: #183b62; color: #fff; font-size: 30rpx; }
+.settings-button { width: 62rpx; height: 62rpx; padding: 0; border-radius: 50%; background: #e7e9ee; color: #5d6a7e; line-height: 62rpx; }
+.reminder { display: flex; align-items: center; gap: 16rpx; min-height: 72rpx; margin-bottom: 22rpx; padding: 14rpx 24rpx; box-sizing: border-box; border-radius: 22rpx; background: #eef1f5; color: #536178; font-size: 24rpx; }
+.reminder-dot { width: 14rpx; height: 14rpx; border-radius: 50%; background: #b36b16; }
+.hero { padding: 42rpx 40rpx 34rpx; border-radius: 40rpx; background: #183b62; color: #fff; box-shadow: 0 24rpx 48rpx rgba(24,59,98,.18); }
+.hero-label { color: rgba(255,255,255,.68); font-size: 24rpx; }
+.hero-number { display: flex; align-items: baseline; margin: 10rpx 0; }
+.hero-number > text:first-child { font-size: 116rpx; font-weight: 700; line-height: 1; }
+.hero-unit { margin-left: 10rpx; font-size: 32rpx; }
+.hero-caption { color: rgba(255,255,255,.72); font-size: 24rpx; }
+.progress { height: 12rpx; margin-top: 30rpx; overflow: hidden; border-radius: 999rpx; background: rgba(255,255,255,.15); }
+.progress-fill { height: 100%; border-radius: inherit; background: #8de5ca; }
+.mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 18rpx; margin-top: 20rpx; }
+.mini-card { padding: 22rpx 26rpx; border-radius: 28rpx; background: #fff; color: #718096; font-size: 22rpx; }
+.mini-number { color: #17243d; font-size: 40rpx; font-weight: 700; }
+.mini-unit { margin-left: 8rpx; color: #718096; font-size: 22rpx; }
+.month-card { margin-top: 20rpx; padding: 30rpx 18rpx; border-radius: 34rpx; background: #fff; }
+.month-head { display: flex; align-items: center; justify-content: space-between; padding: 0 10rpx 22rpx; }
+.month-title { font-size: 32rpx; font-weight: 700; }
+.month-actions { display: flex; align-items: center; gap: 14rpx; color: #8a96a8; font-size: 22rpx; }
+.month-arrow { width: 48rpx; height: 48rpx; padding: 0; border-radius: 50%; background: #f4f5f7; color: #6f7b8c; line-height: 48rpx; }
+.audit { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 20rpx; padding: 18rpx 0; border-top: 1rpx solid #e8e9ed; border-bottom: 1rpx solid #e8e9ed; }
+.audit-item { display: flex; align-items: center; justify-content: space-between; padding: 0 16rpx; color: #68768a; font-size: 20rpx; }
+.audit-item + .audit-item { border-left: 1rpx solid #e8e9ed; }
+.audit-note { display: block; margin-top: 4rpx; color: #a0a8b4; font-size: 16rpx; }
+.audit-number { color: #17243d; font-size: 40rpx; font-weight: 700; }
+.audit-unit { margin-left: 4rpx; color: #718096; font-size: 18rpx; }
+.weekdays, .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8rpx; }
+.weekdays text { padding: 8rpx 0 12rpx; color: #8a96a8; text-align: center; font-size: 20rpx; }
+.empty-cell, .day { min-width: 0; height: 112rpx; border-radius: 18rpx; }
+.day { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f8f9fa; }
+.day:active { opacity: .72; }
+.day-number { font-size: 28rpx; font-weight: 650; }
+.day-status { min-height: 18rpx; margin-top: 8rpx; color: #a0a9b7; font-size: 16rpx; }
+.day.rest { background: transparent; color: #b4bbc6; }
+.day.today { box-shadow: inset 0 0 0 2rpx #183b62; }
+.status-office { background: #e8f6f1; color: #176550; }
+.status-office .day-status { color: #238b71; }
+.status-wfh { background: #e9f0f7; color: #214f7a; }
+.status-wfh .day-status { color: #183b62; }
+.status-leave { background: #fbecee; color: #963b47; }
+.status-leave .day-status { color: #b44d59; }
+.legend { display: flex; justify-content: center; gap: 22rpx; margin-top: 22rpx; color: #7d8898; font-size: 18rpx; }
+.legend-item { display: flex; align-items: center; gap: 8rpx; }
+.legend-dot { width: 12rpx; height: 12rpx; border-radius: 50%; }
+.office-dot { background: #238b71; }
+.wfh-dot { background: #183b62; }
+.leave-dot { background: #b44d59; }
+.error-card { padding: 28rpx; border-radius: 24rpx; background: #fbecee; color: #963b47; font-size: 24rpx; }
