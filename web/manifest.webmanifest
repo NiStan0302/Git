@@ -1,0 +1,20 @@
+{
+  "id": "../",
+  "name": "到岗记",
+  "short_name": "到岗记",
+  "description": "本地 WFH、到岗和请假月历",
+  "lang": "zh-CN",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#183b62",
+  "icons": [
+    {
+      "src": "icons/attendance.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

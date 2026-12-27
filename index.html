@@ -7,6 +7,9 @@
         content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#183b62">
   <title>到岗记</title>
+  <link rel="manifest" href="./web/manifest.webmanifest">
+  <link rel="icon" href="./web/icons/attendance.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./web/icons/attendance.svg">
   <link rel="stylesheet" href="./web/styles.css">
 </head>
 <body>
@@ -108,6 +111,11 @@
     </p>
   </section>
 
+  <div id="update-notice" class="update-notice" hidden>
+    <span>发现新版本</span>
+    <button id="update-refresh" type="button">刷新后生效</button>
+  </div>
+
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="./config/holidays-2026.js"></script>
@@ -124,5 +132,6 @@
   <script src="./web/web-model.js"></script>
   <script src="./web/backup-flow.js"></script>
   <script src="./web/app.js"></script>
+  <script src="./web/pwa.js"></script>
 </body>
 </html>
