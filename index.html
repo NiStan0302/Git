@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#183b62">
+  <title>到岗记</title>
+  <link rel="stylesheet" href="./web/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">✓</span>
+        <span>到岗记</span>
+      </div>
+    </header>
+
+    <section id="reminder" class="reminder" aria-live="polite"></section>
+
+    <section class="hero" aria-live="polite">
+      <span class="eyebrow">该月还需到岗</span>
+      <div class="hero-value">
+        <strong id="remaining-office">0</strong>
+        <span>天</span>
+      </div>
+      <p id="hero-caption"></p>
+      <progress id="office-progress" max="100" value="0"></progress>
+    </section>
+
+    <section class="mini-stats" aria-label="每月统计">
+      <article class="mini-card">
+        <span>本月 WFH</span>
+        <strong><span id="wfh-days">0</span> 天</strong>
+      </article>
+      <article class="mini-card">
+        <span>本月请假</span>
+        <strong><span id="leave-days">0</span> 天</strong>
+      </article>
+    </section>
+
+    <section class="month-card" aria-labelledby="month-title">
+      <div class="month-head">
+        <h1 id="month-title" class="month-title"></h1>
+        <nav class="month-nav" aria-label="切换月份">
+          <button id="previous-month" type="button" aria-label="上个月">‹</button>
+          <span id="year-label">2026</span>
+          <button id="next-month" type="button" aria-label="下个月">›</button>
+        </nav>
+      </div>
+
+      <div class="audit">
+        <div>
+          <span>本月工作日<small>按日历计算</small></span>
+          <strong><span id="base-workdays">0</span><small> 天</small></strong>
+        </div>
+        <div>
+          <span>剩余工作日<small>明天起 · 扣后续请假</small></span>
+          <strong><span id="remaining-workdays">0</span><small> 天</small></strong>
+        </div>
+      </div>
+
+      <div id="weekday-row" class="weekday-row" aria-hidden="true"></div>
+      <div id="calendar-grid" class="calendar-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./config/holidays-2026.js"></script>
+  <script src="./config/holidays-2027.js"></script>
+  <script src="./config/holidays.js"></script>
+  <script src="./utils/calendar.js"></script>
+  <script src="./utils/attendance.js"></script>
+  <script src="./utils/storage.js"></script>
+  <script src="./utils/month-view.js"></script>
+  <script src="./web/storage-adapter.js"></script>
+  <script src="./web/web-model.js"></script>
+  <script src="./web/app.js"></script>
+</body>
+</html>
