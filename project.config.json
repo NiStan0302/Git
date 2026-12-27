@@ -29,6 +29,26 @@
       {
         "value": ".gitignore",
         "type": "file"
+      },
+      {
+        "value": ".github",
+        "type": "folder"
+      },
+      {
+        "value": "scripts",
+        "type": "folder"
+      },
+      {
+        "value": "web",
+        "type": "folder"
+      },
+      {
+        "value": "index.html",
+        "type": "file"
+      },
+      {
+        "value": "service-worker.js",
+        "type": "file"
       }
     ],
     "include": []

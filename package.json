@@ -1,8 +1,10 @@
 {
   "name": "attendance-helper-miniprogram",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "build:web": "node scripts/build-web.js",
+    "serve:web": "node scripts/serve-web.js"
   }
 }

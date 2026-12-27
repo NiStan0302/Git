@@ -1,4 +1,5 @@
 .superpowers/
 .worktrees/
+dist-web/
 node_modules/
 project.private.config.json
